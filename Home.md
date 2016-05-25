@@ -7,11 +7,7 @@ The following links constitute basic good practice for contributing to the SIF 3
 
 _This outlines the global and locale-based structure of the SIF 3 Framework respositories, and how they are administered._
 
-[Contributing to Sif 3 Framework .NET](Contributing to Sif 3 Framework .NET)
-
 [Contributing to Sif 3 Framework Java](Contributing to Sif 3 Framework Java)
-
-[SIF 3 Framework .NET coding style](SIF 3 Framework .NET coding style)
 
 [SIF3 Framework Java coding style](SIF3 Framework Java coding style)
 
