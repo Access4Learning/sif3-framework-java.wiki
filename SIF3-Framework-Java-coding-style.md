@@ -9,9 +9,9 @@ conventions are used.
 
 **Formatting**
 
-The list below summaries some code formatting that is being used within
-the SIF3 Framework. Provided with this document is a code formatting XML
-(SIF3FrameworkCodeStyle.xml) file that can be imported in the Eclipse
+The list below summarises some code formatting that is being used within
+the SIF3 Framework. Provided with this framework is a code formatting XML
+(documentation/UserGuide/SIF3FrameworkCodeStyle.xml) file that can be imported in the Eclipse
 IDE that will apply the format settings to be used otherwise you may
 want to apply the formatting listed below within you IDE of choice:
 
