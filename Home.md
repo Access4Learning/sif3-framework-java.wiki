@@ -1,3 +1,5 @@
+[Locale administrators/gatekeepers page](Guidelines for locale administrators)
+
 # Coding, contributing and committing for SIF 3 Frameworks
 
 The following links constitute basic good practice for contributing to the SIF 3 Frameworks. Contributions that don't follow these guidelines may not be accepted by the gatekeepers of the SIF 3 Frameworks.
