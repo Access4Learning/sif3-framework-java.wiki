@@ -1,0 +1,2 @@
+This is a page for guidelines, rules and notes for locale administrators (ie the gatekeepers of the global branch).
+Feel free to add to this page as needed, and to provide links on it to other resources as required.
