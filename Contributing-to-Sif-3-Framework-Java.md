@@ -30,15 +30,16 @@ JAX-RS is the Java specification for REST web-services. The SIF3 Framework uses 
 base uses the Jersey implementation of the JAX-RS it has also been tested with JBoss RestEasy, which is an alternate JAX-RS
 implementation. As with previous points you must ensure and test your changes with Jersey and RestEasy JAX-RS implementations. 
 In the past we have found that some regular expressions used in annotations do not always work with RestEasy as intended 
-and simple changes to a regular expression in an annotation may fix "incompatibilty" issues. So if you use annotations in
+and simple changes to a regular expression in an annotation may fix "incompatibility" issues. So if you use annotations in
 the REST Webservice implementation, you must test them with both JAX-RS implementations.
 
 ### Web- and Application Servers
 The SIF3 Framework has been used with a number of Java web- and/or application servers. While we cannot test with
 all of them there is a sub-set we take into account in our tests. Code that is provided to the framework that
-touches on web-service functionality must be tested with the follwoing versions of web- and/or application servers:
+touches on web-service functionality must be tested with the following versions of web- and/or application servers:
 - Tomcat v7
 - JBoss 6 (Free or Licenced version)
+- WildFly 10
 - Optionally Jetty 8
 
 The list above mentions a minimum version number. It must be ensured that the code you provide runs on these versions.
@@ -48,24 +49,20 @@ Of course it is fine if it runs on newer versions as well :smiley:.
 The SIF3 Framework has two core components. One relates to consumers (client side) and one relates to providers (server side).
 Many classes are common to both and changes in these classes affect both components. When altering the code base in any way
 you must always consider and test the impact for consumers and providers. The prime candidates of classes that are used in
-both components are in the '**sif3Common**' and '**sif3InfraCommon**' source directories.
+both components are in the '**sif3-common**' and '**sif3-infra-common**' modules.
 
 ### Test Classes and Data Model
 There are a number of test and demo classes that form part of the framework. Their intention is two fold:
-- Test functionality
-- Provide Demo Code on how to use the framework
+- Test functionality (in each **sif3-xxx** module)
+- Provide Demo Code on how to use the framework (**sif3-demo-web** module)
 
 It is important to note that these test and demo classes are based around the SIF AU Data Model. This doesn't mean that the
-framework is tied to that data model at all. None of the classes used in any source directory starting with 'sif3' make
-any assumptions about a data model. Only classes in the directories with a pre-fix 'sif3' form the framework code.
+framework is tied to that data model at all. None of the classes used in any source directory (src/main/java) make
+any assumptions about a data model. Only classes in test directories (src/test/java) may use a locale data model. These test classes do not form part of the final framework libraries.
 
 ### Source Code dependencies
-The SIF3 Framework has a hierarchy of source directories. It determines which package can import classes from which other 
-package. You can verify that the import dependencies aren't broken by running the appropriate ant task. Run them in the
-following order to ensure that no package hierarchy is violated:
+The SIF3 Framework has a hierarchy of source directories. Since v0.10 that is guarantied simply by the fact that the framework is a multi-module maven project. The dependency hierarchy is implied by the maven module structure. Please do not change the dependency hierarchy as you may violate intended software layers (i.e. sif3-common module should not have any web layer implementations or infrastructure classes based on the infrastructure xsd).
 
-1. 02-clean
-2. 03-jar-components
+The basic module hierarchy is:
 
-If you get no compilation errors that relate to imports then your dependency hierarchy is correct. Generally the hierarchy is:
-> sif3Common<-sif3InfraModel<-sif3InfraCommon<-sif3InfraREST.
+> sif3-common <- sif3-infra-model <- sif3-infra-common <- sif3-infra-rest.
