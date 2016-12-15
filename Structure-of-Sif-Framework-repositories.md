@@ -42,7 +42,6 @@ Currently, the following repositories exist:
 
 * nsip/sif3-framework-java (fork of Access4Learning)
 * nsip/sif3-framework-dotnet (fork of Access4Learning)
-* nsip/sif3-framework-demos-au-java (locale-specific demo for Australia)
 * nsip/sif3-framework-demos-au-dotnet (locale-specific demo for Australia)
 
 If and when other locale-specific githubs, framework branches and demos are created, a similar naming policy should be followed.
