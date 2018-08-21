@@ -24,7 +24,7 @@ want to apply the formatting listed below within you IDE of choice:
     “else” of an if-statement is on a new line rather than after the
     closing “}” of the “if”.
 
--   Opening and closing braces must be used event if a block is made up
+-   Opening and closing braces must be used even if a block is made up
     of a single statement only. For example and if-statement with only
     one statement still must have the {} braces. See example in
     Appendix A.
