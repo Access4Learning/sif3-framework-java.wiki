@@ -9,7 +9,7 @@ To reduce unnecessary work for others, please structure your contributions into 
 The Java version of the SIF3 Framework has been used in a number of high profile projects with some constraints on what changes may be allowed. This mainly relates to environments the framework has been tested in. If you want to contribute code to this framework, you must ensure that these environments are considered and that the code works with them. The list below highlights the core points to take into account when developing and testing your code.
 
 ### Java Version
-Since v0.9.0 the SIF3 Framework will no longer support Java 6. The minimum requirement is Java 7. This is the version it must be tested with. It is also enforced with appropriate settings in the pom.xml. While it is acknowledged that Java 8 is a much more recent version there are still core projects that use Java 7. Therefore you must ensure that you compile, build and test your additions/bug fixes with Java 7. Avoid Java 8 features such as the new Date/Time libraries or Lambda notations.
+Since v0.14.0 the SIF3 Framework will no longer support Java 6 or 7. The minimum requirement is Java 8. This is the version it must be tested with. It is also enforced with appropriate settings in the pom.xml.
 
 ### Servlet Version
 The provider component of the SIF3 Framework requires the Servlet 3.0 specification. It has also been tested with the Servlet 3.1 specification. You must ensure that your development runs with a Servlet version 3.0 and above.
@@ -23,9 +23,9 @@ the REST Webservice implementation, you must test them with both JAX-RS implemen
 
 ### Web- and Application Servers
 The SIF3 Framework has been used with a number of Java web- and/or application servers. While we cannot test with all of them there is a sub-set we take into account in our tests. Code that is provided to the framework that touches on web-service functionality must be tested with the following versions of web- and/or application servers:
-- Tomcat v7
+- Tomcat v7, v8, v8.5
 - JBoss 6 (Free or Licenced version)
-- WildFly 10
+- WildFly 10+
 - Optionally Jetty 8
 
 The list above mentions a minimum version number. It must be ensured that the code you provide runs on these versions. Of course it is fine if it runs on newer versions as well :smiley:. 
